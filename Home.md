@@ -48,8 +48,8 @@ Fetches the issue, clones the repo, bootstraps the environment (deterministic pr
 
 ## Contributing
 
-See [`CONTRIBUTING.md`](https://github.com/arunsoman/atomic-forge/blob/main/CONTRIBUTING.md) for dev setup, the `AtomicTask` contract, and how to add a benchmark case.
+See [`CONTRIBUTING.md`](https://github.com/kannamma-labs/atomic-forge/blob/main/CONTRIBUTING.md) for dev setup, the `AtomicTask` contract, and how to add a benchmark case.
 
 ## License
 
-[MIT](https://github.com/arunsoman/atomic-forge/blob/main/LICENSE).
+[Business Source License 1.1](https://github.com/kannamma-labs/atomic-forge/blob/main/LICENSE) — production use requires a commercial license; converts to GPL-3.0+ on 2030-08-29.
